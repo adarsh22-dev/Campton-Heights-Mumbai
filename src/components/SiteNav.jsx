@@ -14,6 +14,14 @@ const LINKS = [
 
 export default function SiteNav() {
   const [open, setOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 80)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : ''
@@ -23,7 +31,7 @@ export default function SiteNav() {
   }, [open])
 
   return (
-    <header id="site-nav" className={'on' + (open ? ' menu-open' : '')}>
+    <header id="site-nav" className={'on' + (scrolled ? ' scrolled' : '') + (open ? ' menu-open' : '')}>
       <a href="#hero" className="brand" onClick={() => setOpen(false)}>
         {PROJECT.name}
       </a>

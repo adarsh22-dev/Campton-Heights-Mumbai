@@ -58,10 +58,25 @@ export default function EnquiryForm() {
   return (
     <section id="contact" className="band alt">
       <div className="in">
-        <p className="eyebrow">Get in touch</p>
-        <h2>Enquire about Campton Heights</h2>
-        <p className="lead">Share your details and the sales team will call you back with the price list, floor plan and availability.</p>
-        <form className="form" onSubmit={submit} noValidate>
+        <div className="contact-grid">
+          <div className="contact-intro">
+            <p className="eyebrow">Get in touch</p>
+            <h2>Enquire about Campton Heights</h2>
+            <p className="lead">Share your details and the sales team will call you back with the price list, floor plan and availability.</p>
+            <div className="contact-actions">
+              {wa && (
+                <a className="btn gold" href={`https://wa.me/${wa}`} target="_blank" rel="noopener">
+                  WhatsApp us
+                </a>
+              )}
+              {PROJECT.phone && (
+                <a className="btn ghost" href={`tel:${PROJECT.phone}`}>
+                  Call {PROJECT.phone}
+                </a>
+              )}
+            </div>
+          </div>
+          <form className="form" onSubmit={submit} noValidate>
           <div className="field">
             <label htmlFor="f-name">Full name *</label>
             <input id="f-name" autoComplete="name" value={form.name} onChange={e => set('name', e.target.value)} aria-invalid={!!errs.name} aria-describedby={errs.name ? 'e-name' : undefined} />
@@ -105,23 +120,14 @@ export default function EnquiryForm() {
           </div>
           <div className="field wide row-btns">
             <button type="submit" className="btn gold">Submit enquiry</button>
-            {wa && (
-              <a className="btn ghost" href={`https://wa.me/${wa}`} target="_blank" rel="noopener">
-                WhatsApp us
-              </a>
-            )}
-            {PROJECT.phone && (
-              <a className="btn ghost" href={`tel:${PROJECT.phone}`}>
-                Call {PROJECT.phone}
-              </a>
-            )}
           </div>
           {sent && (
             <p className="sent wide" role="status">
               Thank you, {form.name}. Your enquiry has been prepared{wa ? ' in WhatsApp' : ''} — our team will contact you shortly.
             </p>
           )}
-        </form>
+          </form>
+        </div>
       </div>
     </section>
   )

@@ -313,3 +313,17 @@ dlg.lb .lbx{position:absolute;top:18px;right:18px}
  .price-grid{grid-template-columns:minmax(0,1fr)}
  .hero-facts{display:none}
 }
+
+/* Contact two-column */
+.contact-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:34px 56px;align-items:start}
+.contact-intro{position:sticky;top:96px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.contact-grid .form{margin-top:0;max-width:none;background:#ffffff0a;border:1px solid #e3bd9226;border-radius:20px;padding:26px}
+@media(max-width:899px){
+ .contact-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+ .contact-intro{position:static}
+}
+@media(max-width:599px){
+ .contact-grid .form{padding:20px 16px}
+ .contact-actions .btn{flex:1}
+}

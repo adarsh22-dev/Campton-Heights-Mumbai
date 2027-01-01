@@ -7,7 +7,7 @@ export default function Footer() {
         <b>
           {PROJECT.name}, {PROJECT.location}. By {PROJECT.builder}.
         </b>
-        <span>MahaRERA registration number: {PROJECT.permit || 'N/A'}</span>
+        <span>RERA / advertising permit number: {PROJECT.permit || 'N/A'}</span>
         <p>
           Artistic impression. Images are computer generated and may differ from the finished building and the
           actual view.

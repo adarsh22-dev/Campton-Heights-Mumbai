@@ -211,7 +211,7 @@ export default function Hero({ cur, onPick, tourOpen, onEnter }) {
           <img
             src={asset(BUILDING.evening)}
             id="eve"
-            alt="Campton Heights in the evening with a city skyline behind it"
+            alt="Campton Heights in the evening with the Dubai skyline behind it"
             draggable="false"
           />
           {FLOORS.map(floor => {

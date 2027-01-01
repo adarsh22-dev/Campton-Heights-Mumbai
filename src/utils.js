@@ -1,7 +1,9 @@
+import { PROJECT } from './data/project'
+
 export const num = n => Number(n).toLocaleString('en-US')
 
-export const cash = n =>
-  n >= 1e7 ? '₹' + (n / 1e7).toFixed(2) + '\u00a0Cr' : '₹' + (n / 1e5).toFixed(2) + '\u00a0Lakh'
+export const cash = (n, currency = PROJECT.currency) =>
+  currency + '\u00a0' + num(n)
 
 export const left = f =>
   f.available ? `${f.available} of ${f.homes} available` : 'Sold out'

@@ -8,6 +8,15 @@ export default function Gallery() {
   const [cat, setCat] = useState('All')
   const [idx, setIdx] = useState(-1)
   const dlgRef = useRef(null)
+  const trackRef = useRef(null)
+
+  const slide = dir => {
+    const el = trackRef.current
+    if (!el) return
+    const card = el.querySelector('.gal-item')
+    const step = card ? card.offsetWidth + 12 : el.clientWidth * 0.8
+    el.scrollBy({ left: dir * step, behavior: 'smooth' })
+  }
 
   const items = GALLERY.filter(g => cat === 'All' || g.category === cat)
   const open = idx >= 0
@@ -51,7 +60,11 @@ export default function Gallery() {
           ))}
         </div>
 
-        <div className="gal-grid">
+        <div className="gal-slider">
+          <button className="round gal-arrow prev" onClick={() => slide(-1)} aria-label="Previous images">
+            ‹
+          </button>
+          <div className="gal-grid" ref={trackRef}>
           {items.map((g, i) => (
             <button
               key={g.title + i}
@@ -73,6 +86,10 @@ export default function Gallery() {
               )}
             </button>
           ))}
+          </div>
+          <button className="round gal-arrow next" onClick={() => slide(1)} aria-label="Next images">
+            ›
+          </button>
         </div>
 
         {VIDEO_TOUR.url ? (

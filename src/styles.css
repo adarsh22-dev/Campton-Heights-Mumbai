@@ -345,3 +345,4 @@ dlg.lb .lbx{position:absolute;top:18px;right:18px}
 }
 
 .gal-grid::-webkit-scrollbar{display:none}
+a.btn.ghost{font-size:13px}

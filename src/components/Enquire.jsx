@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { PROJECT, FLOORS } from '../data/project'
-import { num } from '../utils'
+import { num, cash } from '../utils'
+import { downloadFile } from '../downloads'
 
 const by = Object.fromEntries(FLOORS.map(f => [f.floor, f]))
 
@@ -61,6 +62,24 @@ export default function Enquire({ cur }) {
                 {PROJECT.email}
               </a>
             )}
+            <button
+              className="btn"
+              onClick={() =>
+                downloadFile(
+                  `${PROJECT.name}-brochure.txt`,
+                  [
+                    `${PROJECT.name}, ${PROJECT.location}`,
+                    `Developer: ${PROJECT.builder}`,
+                    `Expected possession: ${PROJECT.possession}`,
+                    `Current selection: Floor ${cur} - ${f.type}, ${num(f.homeSize)} sq ft, from ${cash(f.price)}`,
+                    '',
+                    'Brochure content is sample data until verified project information is supplied.',
+                  ].join('\n')
+                )
+              }
+            >
+              Download brochure
+            </button>
           </div>
         </div>
       </div>

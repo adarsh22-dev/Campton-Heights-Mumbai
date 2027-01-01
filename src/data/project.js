@@ -89,3 +89,146 @@ export const BUILDING = {
   left: 925, right: 1240,        // left and right edge of the tower
   slabs: [112.8, 130.0, 147.2, 164.6, 181.8, 198.9, 215.9, 233.3, 250.5, 267.6, 284.8, 302.1, 319.1, 335.9, 353.8, 371.1, 388.0, 404.2, 420.8, 438.0, 456.0, 473.1, 489.8, 506.8, 525.1, 542.0, 558.9, 575.8, 593.1, 610.1, 627.0, 644.2, 661.3, 678.1, 694.6, 713.1, 728.8, 746.5, 764.0, 780.7, 797.7]
 };
+
+/* 5. EXTRA SECTION DATA ---------------------------------------
+   status: "verified" (confirmed by the project team) or
+   "placeholder" (not yet confirmed - shown with a label in the UI).
+   Do not invent measurements, prices, distances or legal claims. */
+
+export const OVERVIEW = {
+  intro:
+    "Campton Heights is a high-rise residential address by " + PROJECT.builder + " in " + PROJECT.location + ", offering two, three and four bedroom homes and a penthouse across 40 floors.",
+  vision:
+    "The architectural vision pairs a calm, light-filled interior with a landmark tower silhouette. Floor plans grow as the tower rises, giving lower floors compact homes and the upper floors larger residences, up to the penthouse on floor 40.",
+  highlights: [
+    { label: "Total floors", value: "40", verified: true },
+    { label: "Configurations", value: "2, 3, 4 BHK & Penthouse", verified: true },
+    { label: "Possession", value: PROJECT.possession, verified: false },
+    { label: "Developer", value: PROJECT.builder, verified: false },
+  ],
+  notes: [
+    { label: "Location", value: PROJECT.location },
+    { label: "Building type", value: "Residential tower" },
+    { label: "Home sizes", value: "From 1,320 to 5,720 sq ft" },
+    { label: "Availability", value: "See the floor selector on the tower" },
+  ],
+  buildingFeatures: [
+    "Double-height entrance lobby",
+    "High-speed passenger lifts",
+    "24x7 security and surveillance",
+    "Dedicated basement parking",
+    "24x7 power backup for common areas",
+    "Fire safety systems as per code",
+  ],
+  placeholderNote: "Project figures marked as placeholders must be confirmed by the developer before publishing.",
+};
+
+export const AMENITIES = [
+  { name: "Swimming pool", icon: "pool", status: "placeholder", detail: "Landscaped deck with pool." },
+  { name: "Fully equipped gymnasium", icon: "gym", status: "placeholder", detail: "Fitness studio for residents." },
+  { name: "Clubhouse", icon: "club", status: "placeholder", detail: "Residents lounge and social space." },
+  { name: "Landscaped garden", icon: "garden", status: "placeholder", detail: "Green seating areas and walking paths." },
+  { name: "Children's play area", icon: "play", status: "placeholder", detail: "Safe outdoor play zone." },
+  { name: "Indoor games", icon: "games", status: "placeholder", detail: "Games room for all ages." },
+  { name: "Jogging track", icon: "track", status: "placeholder", detail: "Dedicated running loop." },
+  { name: "Multipurpose hall", icon: "hall", status: "placeholder", detail: "Events and community gatherings." },
+  { name: "Security", icon: "shield", status: "placeholder", detail: "Gated entry and surveillance." },
+  { name: "Dedicated parking", icon: "parking", status: "placeholder", detail: "Basement parking for residents." },
+];
+
+export const FLOOR_PLAN_FEATURES = [
+  "Living and dining area",
+  "Master bedroom with attached bathroom",
+  "Modular kitchen provision",
+  "Balcony facing the main view",
+  "Utility area",
+];
+
+export const GALLERY = [
+  { src: "images/building-evening.jpg", category: "Exterior", title: "Tower exterior, evening view", placeholder: false },
+  { src: "images/building-lit.jpg", category: "Exterior", title: "Tower exterior, lit view", placeholder: false },
+  { src: "images/interior-360.jpg", category: "Interior", title: "360 degree living room panorama", placeholder: false },
+  { category: "Living room", title: "Living room", placeholder: true },
+  { category: "Bedroom", title: "Master bedroom", placeholder: true },
+  { category: "Kitchen", title: "Kitchen", placeholder: true },
+  { category: "Bedroom", title: "Second bedroom", placeholder: true },
+  { category: "Bathroom", title: "Bathroom", placeholder: true },
+  { category: "Lobby", title: "Entrance lobby", placeholder: true },
+  { category: "Amenities", title: "Amenities deck", placeholder: true },
+  { category: "Construction", title: "Construction progress photo", placeholder: true },
+];
+
+export const VIDEO_TOUR = {
+  url: "", // add a verified video walkthrough URL (mp4 or embed) to enable
+  poster: "images/building-evening.jpg",
+};
+
+export const LOCATION = {
+  mapQuery: PROJECT.name + ", " + PROJECT.location,
+  verified: false,
+  intro:
+    "Campton Heights is located in " + PROJECT.location + ". Verify the exact address before publishing distances and travel times.",
+  connectivity: [
+    { label: "Railway stations", status: "placeholder", detail: "Nearest station distance and travel time to be verified." },
+    { label: "Metro stations", status: "placeholder", detail: "Nearest metro distance and travel time to be verified." },
+    { label: "Schools", status: "placeholder", detail: "Nearby schools to be verified." },
+    { label: "Colleges", status: "placeholder", detail: "Nearby colleges to be verified." },
+    { label: "Hospitals", status: "placeholder", detail: "Nearby hospitals to be verified." },
+    { label: "Shopping malls", status: "placeholder", detail: "Nearby malls to be verified." },
+    { label: "Business districts", status: "placeholder", detail: "Business hubs and travel time to be verified." },
+    { label: "Airport connectivity", status: "placeholder", detail: "Airport distance and travel time to be verified." },
+  ],
+};
+
+export const CONSTRUCTION = {
+  possession: PROJECT.possession,
+  verified: false,
+  milestones: [
+    { month: "Q1 2026", title: "Ground work and piling", status: "placeholder", detail: "Add verified milestone updates from the project team." },
+    { month: "Q2 2026", title: "Foundation and podium", status: "placeholder", detail: "Add verified milestone updates from the project team." },
+    { month: "Q4 2026", title: "Superstructure begins", status: "placeholder", detail: "Add verified milestone updates from the project team." },
+    { month: "2027", title: "Finishing and facade", status: "placeholder", detail: "Add verified milestone updates from the project team." },
+    { month: PROJECT.possession, title: "Expected possession", status: "placeholder", detail: "Confirm the RERA possession date." },
+  ],
+};
+
+export const DEVELOPER = {
+  name: PROJECT.builder,
+  intro:
+    "Campton Heights is being developed by " + PROJECT.builder + ". Verified company details, experience and completed projects will be published here once supplied.",
+  experience: "To be added",
+  completedProjects: [],
+  awards: [],
+  vision: "To build well-planned, well-built homes with a focus on quality and service.",
+  quality: "Details of construction quality, specifications and warranties to be confirmed by the developer.",
+  verified: false,
+};
+
+export const PRICING = {
+  bookingAmount: null,
+  paymentPlans: [],
+  additionalCharges: [],
+  verified: false,
+  disclaimer:
+    "Prices shown are sample data until verified pricing is supplied. Confirm the current price list, booking amount and payment plan with the sales team.",
+};
+
+export const FAQS = [
+  { q: "Where is Campton Heights located?", a: "Campton Heights is located in " + PROJECT.location + ". Confirm the full address before publishing." },
+  { q: "What apartment configurations are available?", a: "The project offers 2 BHK, 3 BHK, 4 BHK and Penthouse residences across the building." },
+  { q: "How many floors does the building have?", a: "The building has 40 residential floors." },
+  { q: "What amenities are available?", a: "Amenities include a swimming pool, gymnasium, clubhouse, landscaped garden, children's play area, indoor games, jogging track, multipurpose hall, security and parking. Confirm final amenities from the developer." },
+  { q: "Are floor plans available?", a: "Floor plan details are shared on request. Use the floor plan section to request the current plan for your preferred configuration." },
+  { q: "How can I schedule a site visit?", a: "Share your details through the enquiry form or on WhatsApp and the sales team will arrange a site visit." },
+  { q: "How can I receive the price list?", a: "Request the current price list and cost sheet using the enquiry form or WhatsApp enquiry button." },
+  { q: "What is the possession timeline?", a: "The expected possession date is " + PROJECT.possession + ". Confirm this against the MahaRERA registration." },
+  { q: "Is the project RERA registered?", a: "The MahaRERA registration number has not been supplied yet. The compliance section shows the placeholder until verified." },
+];
+
+export const LEGAL = {
+  reraNumber: PROJECT.permit && PROJECT.permit !== "N/A" ? PROJECT.permit : "",
+  reraLink: "",
+  developerDetails: "Developer legal details to be confirmed.",
+  disclaimer:
+    "Images are artistic impressions and may differ from the finished building. Dimensions, pricing and availability are indicative and to be confirmed with the developer. This page is not an offer or contract.",
+};

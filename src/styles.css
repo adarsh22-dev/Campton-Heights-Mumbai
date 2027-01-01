@@ -1,4 +1,4 @@
-@font-face{font-family:Jost;src:url("/fonts/jost.woff2") format("woff2");font-weight:100 900;font-display:swap}
+﻿@font-face{font-family:Jost;src:url("/fonts/jost.woff2") format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:dark;--night:#071446;--deep:#050e33;--sand:#e8d6c3;--ink:#0a1a4f;--gold:#e3bd92;--soft:#c5cdf0}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
@@ -330,7 +330,7 @@ dlg.lb .lbx{position:absolute;top:18px;right:18px}
 
 /* Gallery slider */
 .gal-slider{position:relative;margin-top:8px}
-.gal-grid{display:flex;flex-wrap:nowrap;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 0 14px;scrollbar-width:thin;scrollbar-color:#e3bd9266 transparent}
+.gal-grid{display:flex;flex-wrap:nowrap;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 0 14px;scrollbar-width:none;-ms-overflow-style:none}
 .gal-grid::-webkit-scrollbar{height:6px}
 .gal-grid::-webkit-scrollbar-thumb{background:#e3bd9266;border-radius:99px}
 .gal-item{flex:0 0 clamp(220px,28%,320px);scroll-snap-align:start}
@@ -343,3 +343,5 @@ dlg.lb .lbx{position:absolute;top:18px;right:18px}
  .gal-arrow.prev{left:0}
  .gal-arrow.next{right:0}
 }
+
+.gal-grid::-webkit-scrollbar{display:none}

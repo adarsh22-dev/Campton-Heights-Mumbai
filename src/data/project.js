@@ -1,4 +1,4 @@
-/* ============================================================
+﻿/* ============================================================
    CAMPTON HEIGHTS - the only file you need to edit
    Change a value between the quotes, save, commit and push.
    ============================================================ */
@@ -21,12 +21,12 @@ export const PROJECT = {
 /* 2. 360 PICTURES -------------------------------------------- 
    One 2:1 panorama per apartment type. Only one picture was supplied, so
    all types use it for now. To add one: put the file in public/images
-   and change the path here, e.g. "images/penthouse-360.jpg" */
+   and change the path here, e.g. "images/penthouse-360.png" */
 const INTERIOR = {
-  "2 bedroom": "images/interior-360.jpg",
-  "3 bedroom": "images/interior-360.jpg",
-  "4 bedroom": "images/interior-360.jpg",
-  "Penthouse": "images/interior-360.jpg"
+  "2 bedroom": "images/interior-360.png",
+  "3 bedroom": "images/interior-360.png",
+  "4 bedroom": "images/interior-360.png",
+  "Penthouse": "images/interior-360.png"
 };
 
 /* 3. FLOORS - SAMPLE DATA, REPLACE BEFORE GOING LIVE ---------
@@ -83,8 +83,8 @@ export const FLOORS = [
    slabs = height of every slab line measured in the picture, from the top of
    floor 40 down to the bottom of floor 1 (41 lines for 40 floors). */
 export const BUILDING = {
-  evening: "images/building-evening.jpg",
-  lit: "images/building-lit.jpg",
+  evening: "images/building-evening.png",
+  lit: "images/building-lit.png",
   width: 1672, height: 941,      // the measurements below use this scale
   left: 925, right: 1240,        // left and right edge of the tower
   slabs: [112.8, 130.0, 147.2, 164.6, 181.8, 198.9, 215.9, 233.3, 250.5, 267.6, 284.8, 302.1, 319.1, 335.9, 353.8, 371.1, 388.0, 404.2, 420.8, 438.0, 456.0, 473.1, 489.8, 506.8, 525.1, 542.0, 558.9, 575.8, 593.1, 610.1, 627.0, 644.2, 661.3, 678.1, 694.6, 713.1, 728.8, 746.5, 764.0, 780.7, 797.7]
@@ -145,9 +145,9 @@ export const FLOOR_PLAN_FEATURES = [
 ];
 
 export const GALLERY = [
-  { src: "images/building-evening.jpg", category: "Exterior", title: "Tower exterior, evening view", placeholder: false },
-  { src: "images/building-lit.jpg", category: "Exterior", title: "Tower exterior, lit view", placeholder: false },
-  { src: "images/interior-360.jpg", category: "Interior", title: "360 degree living room panorama", placeholder: false },
+  { src: "images/building-evening.png", category: "Exterior", title: "Tower exterior, evening view", placeholder: false },
+  { src: "images/building-lit.png", category: "Exterior", title: "Tower exterior, lit view", placeholder: false },
+  { src: "images/interior-360.png", category: "Interior", title: "360 degree living room panorama", placeholder: false },
   { category: "Living room", title: "Living room", placeholder: true },
   { category: "Bedroom", title: "Master bedroom", placeholder: true },
   { category: "Kitchen", title: "Kitchen", placeholder: true },
@@ -160,7 +160,7 @@ export const GALLERY = [
 
 export const VIDEO_TOUR = {
   url: "", // add a verified video walkthrough URL (mp4 or embed) to enable
-  poster: "images/building-evening.jpg",
+  poster: "images/building-evening.png",
 };
 
 export const LOCATION = {
@@ -232,3 +232,4 @@ export const LEGAL = {
   disclaimer:
     "Images are artistic impressions and may differ from the finished building. Dimensions, pricing and availability are indicative and to be confirmed with the developer. This page is not an offer or contract.",
 };
+

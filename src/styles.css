@@ -366,3 +366,9 @@ a.btn.ghost{font-size:13px}
  #pricing .price-grid b{font-size:clamp(18px,5.4vw,24px);margin:10px 0 2px}
  #pricing .price-grid span{font-size:11px}
 }
+@media (max-width: 599px) {
+    #pricing .price-grid b {
+        font-size: clamp(15px, 4.4vw, 24px);
+        margin: 10px 0 2px;
+    }
+}

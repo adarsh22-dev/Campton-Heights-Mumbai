@@ -35,18 +35,24 @@ export default function SiteNav() {
   }, [open])
 
   return (
-    <header id="site-nav" className={show || open ? 'on' : ''}>
+    <header id="site-nav" className={(show || open ? 'on' : '') + (open ? ' menu-open' : '')}>
       <a href="#hero" className="brand" onClick={() => setOpen(false)}>
         {PROJECT.name}
       </a>
+      <div
+        className={'nav-scrim' + (open ? ' open' : '')}
+        aria-hidden="true"
+        onClick={() => setOpen(false)}
+      />
       <nav aria-label="Sections" id="site-nav-links" className={open ? 'open' : ''}>
+        <p className="nav-title">Menu</p>
         {LINKS.map(([label, href]) => (
           <a key={href} href={href} onClick={() => setOpen(false)}>
             {label}
           </a>
         ))}
         <a href="#enquire" className="btn gold" onClick={() => setOpen(false)}>
-          Enquire
+          Enquire now
         </a>
       </nav>
       <button

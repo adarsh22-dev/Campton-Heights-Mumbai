@@ -346,3 +346,4 @@ dlg.lb .lbx{position:absolute;top:18px;right:18px}
 
 .gal-grid::-webkit-scrollbar{display:none}
 a.btn.ghost{font-size:13px}
+@media(max-width:599px){.amen-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.amen-card{padding:16px 14px 18px}.amen-card .ico{width:42px;height:42px;border-radius:12px;margin-bottom:10px}.amen-card h3{font-size:15px}.amen-card p{font-size:13px}}

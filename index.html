@@ -1,51 +1,15 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Campton Heights, Mumbai</title>
-<meta name="description" content="Campton Heights, 40 residential floors in Mumbai by A to Z builders. Choose a floor on the tower and look around inside in 360 degrees.">
-<meta name="theme-color" content="#071446">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23071446'/%3E%3Cpath d='M10 5c7 5-3 13 0 22M22 5c-7 5 3 13 0 22' stroke='%23e3bd92' stroke-width='2.4' fill='none'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
-<section id="hero">
- <nav aria-label="Main"><a href="#hero">Campton Heights</a><a href="#homes">Homes</a><a href="#floors">Floors</a><a href="#enquire">Enquire</a></nav>
- <div id="intro">
-  <h1>Campton Heights</h1>
-  <p>Pick a floor on the tower, then step inside and look around.</p>
-  <dl id="facts"></dl>
-  <small>Artistic impression.<span class="sample"> Sample sizes, prices and availability.</span></small>
- </div>
- <div id="stage">
-  <div id="pic"><img src="images/building-evening.jpg" id="eve" alt="Campton Heights in the evening with a city skyline behind it" draggable="false">
-   <div id="hit" role="slider" tabindex="0" aria-label="Choose a floor. Press Enter to look inside" aria-valuemin="1" aria-valuemax="40"></div></div>
-  <div id="shade"></div><div id="lead"></div>
- </div>
- <aside id="card" aria-live="polite">
-  <header><h2 id="cf"></h2><button class="round" id="dn" aria-label="One floor down">↓</button><button class="round" id="up" aria-label="One floor up">↑</button></header>
-  <div id="cb"></div>
-  <button class="gold" id="go">Look inside</button>
- </aside>
-</section>
-
-<section id="homes" class="band"><div class="in"><h2>Four kinds of home, larger as you rise</h2><p class="sample note">Sample sizes and prices</p><div id="types"></div></div></section>
-
-<section id="floors" class="band"><div class="in"><h2>Every floor and what is left</h2><p class="sample note">Sample prices and availability</p><div id="fil" role="group" aria-label="Filter floors"></div><div id="list"></div></div></section>
-
-<section id="enquire" class="band"><div class="in"><div><h2>Ask about a floor</h2><p>Your message follows the floor you picked on the tower. Send it to the sales team as it is, or add your own questions.</p></div>
-<div><div id="msg"></div><div id="acts"></div></div></div></section>
-<footer><div class="in"><b id="fn"></b><span id="permit"></span><p>Artistic impression. Images are computer generated and may differ from the finished building and the actual view.<span class="sample"> Sizes, prices and availability on this page are sample data.</span></p></div></footer>
-
-<dialog id="tour" aria-label="360 degree view inside the apartment">
- <div id="view" tabindex="0" role="img" aria-label="Living room with kitchen, dining table, sofa and balcony. Drag or use arrow keys to look around"></div>
- <span id="tip">Drag to look around</span><button id="shut">Back to tower</button>
- <div id="bar"><div style="display:block"><h2 id="tf"></h2><p id="tt"></p></div><div><button class="round" id="tdn" aria-label="One floor down">↓</button><button class="round" id="tup" aria-label="One floor up">↑</button><button class="round" id="zo" aria-label="Zoom out">−</button><button class="round" id="zi" aria-label="Zoom in">+</button></div></div>
-</dialog>
-
-<script src="floors.js"></script>
-<script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Campton Heights, Mumbai</title>
+    <meta name="description" content="Campton Heights, 40 residential floors in Mumbai by A to Z builders. Choose a floor on the tower and look around inside in 360 degrees.">
+    <meta name="theme-color" content="#071446">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23071446'/%3E%3Cpath d='M10 5c7 5-3 13 0 22M22 5c-7 5 3 13 0 22' stroke='%23e3bd92' stroke-width='2.4' fill='none'/%3E%3C/svg%3E">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

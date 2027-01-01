@@ -180,12 +180,6 @@ export default function Hero({ cur, onPick, tourOpen, onEnter }) {
 
   return (
     <section id="hero" ref={heroRef}>
-      <nav aria-label="Main">
-        <a href="#hero">{PROJECT.name}</a>
-        <a href="#homes">Homes</a>
-        <a href="#floors">Floors</a>
-        <a href="#enquire">Enquire</a>
-      </nav>
       <div id="intro">
         <h1>{PROJECT.name}</h1>
         <p>Pick a floor on the tower, then step inside and look around.</p>

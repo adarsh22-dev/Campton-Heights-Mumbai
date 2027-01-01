@@ -55,7 +55,7 @@ dl{margin:0}#card dl div{display:flex;justify-content:space-between;gap:12px;pad
 #types h3{font-weight:500;font-size:22px}#types b{display:block;font-weight:400;font-size:clamp(34px,3.6vw,50px);line-height:1.1;margin:14px 0 2px}
 #types p{color:var(--soft)}#types button{margin-top:18px;background:#ffffff1a;color:#fff}#types button:hover{background:#ffffff33}
 @media(max-width:899px){#types{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 24px}}
-@media(max-width:480px){#types{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#types{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}#types h3{font-size:18px}#types b{font-size:clamp(28px,8vw,36px)}#types p{font-size:15px}#types button{width:100%;padding:10px 12px;font-size:14px}}
 
 #floors{background:var(--sand);color:var(--ink)}
 #fil{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 20px}#fil button{background:#0a1a4f14;color:var(--ink)}#fil button:not([aria-pressed=true]):hover{background:#0a1a4f26}#fil [aria-pressed=true]{background:var(--ink);color:#fff}
